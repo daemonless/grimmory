@@ -38,7 +38,8 @@ LABEL org.opencontainers.image.title="Grimmory" \
       io.daemonless.healthcheck-url="${HEALTHCHECK_ENDPOINT}"
 
 # Install runtime dependencies
-RUN pkg update && \
+RUN pkg-slim enable && \
+    pkg update && \
     pkg install -y ${PACKAGES} && \
     pkg clean -ay && \
     rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
