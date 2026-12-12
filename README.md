@@ -27,19 +27,8 @@ Self-hosted digital library — successor to BookLore, with smart shelves, metad
 | **Source** | [https://github.com/grimmory-tools/grimmory](https://github.com/grimmory-tools/grimmory) |
 | **Website** | [https://grimmory.org/](https://grimmory.org/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-
-## Parts
-
-| Service | Image | Role | |
-|---|---|---|---|
-| **grimmory** | `ghcr.io/daemonless/grimmory:latest` |  | [docs](https://github.com/daemonless/grimmory) |
-| **mariadb** | `ghcr.io/daemonless/mariadb:latest` |  | [docs](https://github.com/daemonless/mariadb) |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -358,6 +347,21 @@ OPTION from=ghcr.io/daemonless/grimmory:${tag}
 
 Save the files above, then run `appjail-director up`.
 
+### Fjord
+
+Install and manage **Grimmory** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install grimmory
+```
+
+## Parts
+
+| Service | Image | Role | |
+|---|---|---|---|
+| **grimmory** | `ghcr.io/daemonless/grimmory:latest` |  | [docs](https://github.com/daemonless/grimmory) |
+| **mariadb** | `ghcr.io/daemonless/mariadb:latest` |  | [docs](https://github.com/daemonless/mariadb) |
+
 ## Parameters
 
 ### Environment Variables
@@ -391,6 +395,11 @@ Save the files above, then run `appjail-director up`.
 | `/app/data` | Configuration and application data |
 | `/books` | Book library directory |
 | `/bookdrop` | Drop folder for automatic imports |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
