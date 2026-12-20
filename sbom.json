@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-20T14:46:57Z",
+  "generated": "2026-12-20T23:53:09Z",
   "image": "grimmory",
   "tags": {
     "latest": {
-      "app_version": "3.6.0",
+      "app_version": "3.7.0",
       "arch": "amd64",
-      "generated": "2026-12-20T14:45:36Z",
+      "generated": "2026-12-20T23:52:16Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1209,7 +1209,7 @@
           {
             "name": "com.nimbusds:nimbus-jose-jwt",
             "purl": "",
-            "version": "10.11"
+            "version": "10.11.1"
           },
           {
             "name": "com.squareup.okio:okio-jvm",
@@ -1219,7 +1219,7 @@
           {
             "name": "com.sun.istack:istack-commons-runtime",
             "purl": "",
-            "version": "4.1.2"
+            "version": "4.1.3"
           },
           {
             "name": "com.twelvemonkeys.common:common-image",
@@ -1364,7 +1364,7 @@
           {
             "name": "jakarta.xml.bind:jakarta.xml.bind-api",
             "purl": "",
-            "version": "4.0.5"
+            "version": "4.0.6"
           },
           {
             "name": "net.bytebuddy:byte-buddy",
@@ -1504,17 +1504,17 @@
           {
             "name": "org.glassfish.jaxb:jaxb-core",
             "purl": "",
-            "version": "4.0.9"
+            "version": "4.0.10"
           },
           {
             "name": "org.glassfish.jaxb:jaxb-runtime",
             "purl": "",
-            "version": "4.0.9"
+            "version": "4.0.10"
           },
           {
             "name": "org.glassfish.jaxb:txw2",
             "purl": "",
-            "version": "4.0.9"
+            "version": "4.0.10"
           },
           {
             "name": "org.grimmory:epub4j-core",
@@ -1544,7 +1544,7 @@
           {
             "name": "org.hibernate:hibernate-core",
             "purl": "",
-            "version": "7.4.17.Final"
+            "version": "7.4.18.Final"
           },
           {
             "name": "org.jboss.logging:jboss-logging",
@@ -1614,12 +1614,12 @@
           {
             "name": "org.springdoc:springdoc-openapi-starter-common",
             "purl": "",
-            "version": "3.2.1"
+            "version": "3.3.0"
           },
           {
             "name": "org.springdoc:springdoc-openapi-starter-webmvc-api",
             "purl": "",
-            "version": "3.2.1"
+            "version": "3.3.0"
           },
           {
             "name": "org.springframework.boot:spring-boot",
@@ -1869,7 +1869,7 @@
           {
             "name": "org.tukaani:xz",
             "purl": "",
-            "version": "1.12"
+            "version": "1.13"
           },
           {
             "name": "org.yaml:snakeyaml",
