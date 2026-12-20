@@ -3,14 +3,16 @@
 
 echo "==> Initializing Grimmory..."
 
-# Create directories
-mkdir -p /books /bookdrop /app/data /app/logs
+# Create directories; never chown /books or /bookdrop (user library/drop mounts).
+mkdir -p /books /bookdrop /app/data /app/logs 2>/dev/null || true
 
 # Symlink native kepubify for FreeBSD (grimmory only ships Linux/Mac binaries)
 mkdir -p /app/data/tools/kepubify
 ln -sf /usr/local/bin/kepubify /app/data/tools/kepubify/kepubify-linux-64bit
 
-# Set permissions
-chown -R bsd:bsd /books /bookdrop /app
+# Set permissions on internal app state only
+if [ "$(id -u)" = 0 ]; then
+    chown -R bsd:bsd /app
+fi
 
 echo "==> Grimmory initialized"
