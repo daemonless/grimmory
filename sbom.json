@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-12T01:18:14Z",
+  "generated": "2026-12-20T14:46:57Z",
   "image": "grimmory",
   "tags": {
     "latest": {
       "app_version": "3.6.0",
       "arch": "amd64",
-      "generated": "2026-12-12T01:17:13Z",
+      "generated": "2026-12-20T14:45:36Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -316,7 +316,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -1159,12 +1159,12 @@
           {
             "name": "ch.qos.logback:logback-classic",
             "purl": "",
-            "version": "1.5.38"
+            "version": "1.6.6"
           },
           {
             "name": "ch.qos.logback:logback-core",
             "purl": "",
-            "version": "1.5.38"
+            "version": "1.6.6"
           },
           {
             "name": "com.fasterxml.jackson.core:jackson-annotations",
@@ -1172,39 +1172,19 @@
             "version": "2.21"
           },
           {
-            "name": "com.fasterxml.jackson.core:jackson-core",
-            "purl": "",
-            "version": "2.21.5"
-          },
-          {
-            "name": "com.fasterxml.jackson.core:jackson-databind",
-            "purl": "",
-            "version": "2.21.5"
-          },
-          {
-            "name": "com.fasterxml.jackson.dataformat:jackson-dataformat-yaml",
-            "purl": "",
-            "version": "2.21.5"
-          },
-          {
-            "name": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310",
-            "purl": "",
-            "version": "2.21.5"
-          },
-          {
             "name": "com.fasterxml:classmate",
             "purl": "",
-            "version": "1.7.3"
+            "version": "1.8.0"
           },
           {
             "name": "com.github.ben-manes.caffeine:caffeine",
             "purl": "",
-            "version": "3.2.4"
+            "version": "3.3.1"
           },
           {
             "name": "com.github.junrar:junrar",
             "purl": "",
-            "version": "8.1.1"
+            "version": "8.1.2"
           },
           {
             "name": "com.github.stephenc.jcip:jcip-annotations",
@@ -1214,12 +1194,12 @@
           {
             "name": "com.google.code.gson:gson",
             "purl": "",
-            "version": "2.13.1"
+            "version": "2.14.0"
           },
           {
             "name": "com.google.errorprone:error_prone_annotations",
             "purl": "",
-            "version": "2.49.0"
+            "version": "2.50.0"
           },
           {
             "name": "com.neovisionaries:nv-i18n",
@@ -1229,12 +1209,12 @@
           {
             "name": "com.nimbusds:nimbus-jose-jwt",
             "purl": "",
-            "version": "10.9.1"
+            "version": "10.11"
           },
           {
             "name": "com.squareup.okio:okio-jvm",
             "purl": "",
-            "version": "3.17.0"
+            "version": "3.18.2"
           },
           {
             "name": "com.sun.istack:istack-commons-runtime",
@@ -1244,57 +1224,57 @@
           {
             "name": "com.twelvemonkeys.common:common-image",
             "purl": "",
-            "version": "3.15.0"
+            "version": "3.15.3"
           },
           {
             "name": "com.twelvemonkeys.common:common-io",
             "purl": "",
-            "version": "3.15.0"
+            "version": "3.15.3"
           },
           {
             "name": "com.twelvemonkeys.common:common-lang",
             "purl": "",
-            "version": "3.15.0"
+            "version": "3.15.3"
           },
           {
             "name": "com.twelvemonkeys.imageio:imageio-bmp",
             "purl": "",
-            "version": "3.15.0"
+            "version": "3.15.3"
           },
           {
             "name": "com.twelvemonkeys.imageio:imageio-core",
             "purl": "",
-            "version": "3.15.0"
+            "version": "3.15.3"
           },
           {
             "name": "com.twelvemonkeys.imageio:imageio-jpeg",
             "purl": "",
-            "version": "3.15.0"
+            "version": "3.15.3"
           },
           {
             "name": "com.twelvemonkeys.imageio:imageio-metadata",
             "purl": "",
-            "version": "3.15.0"
+            "version": "3.15.3"
           },
           {
             "name": "com.twelvemonkeys.imageio:imageio-tiff",
             "purl": "",
-            "version": "3.15.0"
+            "version": "3.15.3"
           },
           {
             "name": "com.twelvemonkeys.imageio:imageio-webp",
             "purl": "",
-            "version": "3.15.0"
+            "version": "3.15.3"
           },
           {
             "name": "com.zaxxer:HikariCP",
             "purl": "",
-            "version": "7.0.2"
+            "version": "7.1.0"
           },
           {
             "name": "commons-codec:commons-codec",
             "purl": "",
-            "version": "1.21.0"
+            "version": "1.22.1"
           },
           {
             "name": "commons-io:commons-io",
@@ -1304,47 +1284,47 @@
           {
             "name": "commons-logging:commons-logging",
             "purl": "",
-            "version": "1.3.6"
+            "version": "1.4.0"
           },
           {
             "name": "io.micrometer:micrometer-commons",
             "purl": "",
-            "version": "1.17.1"
+            "version": "1.18.0"
           },
           {
             "name": "io.micrometer:micrometer-core",
             "purl": "",
-            "version": "1.17.1"
+            "version": "1.18.0"
           },
           {
             "name": "io.micrometer:micrometer-jakarta9",
             "purl": "",
-            "version": "1.17.1"
+            "version": "1.18.0"
           },
           {
             "name": "io.micrometer:micrometer-observation",
             "purl": "",
-            "version": "1.17.1"
+            "version": "1.18.0"
           },
           {
             "name": "io.projectreactor:reactor-core",
             "purl": "",
-            "version": "3.8.7"
+            "version": "3.9.0"
           },
           {
-            "name": "io.swagger.core.v3:swagger-annotations-jakarta",
+            "name": "io.swagger.core.v3:swagger-annotations",
             "purl": "",
-            "version": "2.2.55"
+            "version": "3.0.0"
           },
           {
-            "name": "io.swagger.core.v3:swagger-core-jakarta",
+            "name": "io.swagger.core.v3:swagger-core",
             "purl": "",
-            "version": "2.2.55"
+            "version": "3.0.0"
           },
           {
-            "name": "io.swagger.core.v3:swagger-models-jakarta",
+            "name": "io.swagger.core.v3:swagger-models",
             "purl": "",
-            "version": "2.2.55"
+            "version": "3.0.0"
           },
           {
             "name": "jakarta.activation:jakarta.activation-api",
@@ -1389,7 +1369,7 @@
           {
             "name": "net.bytebuddy:byte-buddy",
             "purl": "",
-            "version": "1.18.11"
+            "version": "1.18.17"
           },
           {
             "name": "net.jthink:jaudiotagger",
@@ -1409,7 +1389,12 @@
           {
             "name": "org.apache.commons:commons-lang3",
             "purl": "",
-            "version": "3.20.0"
+            "version": "3.21.0"
+          },
+          {
+            "name": "org.apache.commons:commons-secure-xml",
+            "purl": "",
+            "version": "1.1.0"
           },
           {
             "name": "org.apache.commons:commons-text",
@@ -1419,52 +1404,52 @@
           {
             "name": "org.apache.logging.log4j:log4j-api",
             "purl": "",
-            "version": "2.25.5"
+            "version": "2.26.1"
           },
           {
             "name": "org.apache.logging.log4j:log4j-to-slf4j",
             "purl": "",
-            "version": "2.25.5"
+            "version": "2.26.1"
           },
           {
             "name": "org.apache.tika:tika-core",
             "purl": "",
-            "version": "4.0.0"
+            "version": "4.2.0"
           },
           {
             "name": "org.apache.tomcat.embed:tomcat-embed-core",
             "purl": "",
-            "version": "11.0.24"
+            "version": "11.0.27"
           },
           {
             "name": "org.apache.tomcat.embed:tomcat-embed-el",
             "purl": "",
-            "version": "11.0.24"
+            "version": "11.0.27"
           },
           {
             "name": "org.apache.tomcat.embed:tomcat-embed-websocket",
             "purl": "",
-            "version": "11.0.24"
+            "version": "11.0.27"
           },
           {
             "name": "org.aspectj:aspectjweaver",
             "purl": "",
-            "version": "1.9.25.1"
+            "version": "1.9.27"
           },
           {
             "name": "org.commonmark:commonmark",
             "purl": "",
-            "version": "0.30.0"
+            "version": "0.31.0"
           },
           {
             "name": "org.commonmark:commonmark-ext-gfm-strikethrough",
             "purl": "",
-            "version": "0.30.0"
+            "version": "0.31.0"
           },
           {
             "name": "org.commonmark:commonmark-ext-gfm-tables",
             "purl": "",
-            "version": "0.30.0"
+            "version": "0.31.0"
           },
           {
             "name": "org.eclipse.angus:angus-activation",
@@ -1504,12 +1489,12 @@
           {
             "name": "org.flywaydb:flyway-core",
             "purl": "",
-            "version": "12.4.0"
+            "version": "12.11.0"
           },
           {
             "name": "org.flywaydb:flyway-mysql",
             "purl": "",
-            "version": "13.6.0"
+            "version": "12.11.0"
           },
           {
             "name": "org.freemarker:freemarker",
@@ -1539,7 +1524,7 @@
           {
             "name": "org.grimmory:pdfium4j",
             "purl": "",
-            "version": "1.2.0"
+            "version": "1.3.0"
           },
           {
             "name": "org.hdrhistogram:HdrHistogram",
@@ -1554,12 +1539,12 @@
           {
             "name": "org.hibernate.validator:hibernate-validator",
             "purl": "",
-            "version": "9.1.3.Final"
+            "version": "9.1.6.Final"
           },
           {
             "name": "org.hibernate:hibernate-core",
             "purl": "",
-            "version": "7.4.8.Final"
+            "version": "7.4.17.Final"
           },
           {
             "name": "org.jboss.logging:jboss-logging",
@@ -1569,7 +1554,7 @@
           {
             "name": "org.jetbrains.kotlin:kotlin-stdlib",
             "purl": "",
-            "version": "2.3.21"
+            "version": "2.4.21"
           },
           {
             "name": "org.jetbrains:annotations",
@@ -1584,7 +1569,7 @@
           {
             "name": "org.jsoup:jsoup",
             "purl": "",
-            "version": "1.23.2"
+            "version": "1.24.1"
           },
           {
             "name": "org.jspecify:jspecify",
@@ -1599,7 +1584,7 @@
           {
             "name": "org.mariadb.jdbc:mariadb-java-client",
             "purl": "",
-            "version": "3.5.10"
+            "version": "3.5.11"
           },
           {
             "name": "org.reactivestreams:reactive-streams",
@@ -1614,267 +1599,272 @@
           {
             "name": "org.slf4j:jul-to-slf4j",
             "purl": "",
-            "version": "2.0.18"
+            "version": "2.0.20"
           },
           {
             "name": "org.slf4j:slf4j-api",
             "purl": "",
-            "version": "2.0.18"
+            "version": "2.0.20"
+          },
+          {
+            "name": "org.snakeyaml:snakeyaml-engine",
+            "purl": "",
+            "version": "3.0.1"
           },
           {
             "name": "org.springdoc:springdoc-openapi-starter-common",
             "purl": "",
-            "version": "3.1.1"
+            "version": "3.2.1"
           },
           {
             "name": "org.springdoc:springdoc-openapi-starter-webmvc-api",
             "purl": "",
-            "version": "3.1.1"
+            "version": "3.2.1"
           },
           {
             "name": "org.springframework.boot:spring-boot",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-actuator",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-actuator-autoconfigure",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-autoconfigure",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-cache",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-data-commons",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-data-jpa",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-flyway",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-health",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-hibernate",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-http-client",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-http-converter",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-jackson",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-jarmode-tools",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-jdbc",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-jpa",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-mail",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-micrometer-metrics",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-micrometer-observation",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-persistence",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-security",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-servlet",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-sql",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-tomcat",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-transaction",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-validation",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-web-server",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-webmvc",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.boot:spring-boot-websocket",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.data:spring-data-commons",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.data:spring-data-jpa",
             "purl": "",
-            "version": "4.1.1"
+            "version": "4.2.0"
           },
           {
             "name": "org.springframework.security:spring-security-config",
             "purl": "",
-            "version": "7.1.1"
+            "version": "7.2.0"
           },
           {
             "name": "org.springframework.security:spring-security-core",
             "purl": "",
-            "version": "7.1.1"
+            "version": "7.2.0"
           },
           {
             "name": "org.springframework.security:spring-security-crypto",
             "purl": "",
-            "version": "7.1.1"
+            "version": "7.2.0"
           },
           {
             "name": "org.springframework.security:spring-security-web",
             "purl": "",
-            "version": "7.1.1"
+            "version": "7.2.0"
           },
           {
             "name": "org.springframework:spring-aop",
             "purl": "",
-            "version": "7.0.9"
+            "version": "7.1.0"
           },
           {
             "name": "org.springframework:spring-aspects",
             "purl": "",
-            "version": "7.0.9"
+            "version": "7.1.0"
           },
           {
             "name": "org.springframework:spring-beans",
             "purl": "",
-            "version": "7.0.9"
+            "version": "7.1.0"
           },
           {
             "name": "org.springframework:spring-context",
             "purl": "",
-            "version": "7.0.9"
+            "version": "7.1.0"
           },
           {
             "name": "org.springframework:spring-context-support",
             "purl": "",
-            "version": "7.0.9"
+            "version": "7.1.0"
           },
           {
             "name": "org.springframework:spring-core",
             "purl": "",
-            "version": "7.0.9"
+            "version": "7.1.0"
           },
           {
             "name": "org.springframework:spring-expression",
             "purl": "",
-            "version": "7.0.9"
+            "version": "7.1.0"
           },
           {
             "name": "org.springframework:spring-jdbc",
             "purl": "",
-            "version": "7.0.9"
+            "version": "7.1.0"
           },
           {
             "name": "org.springframework:spring-messaging",
             "purl": "",
-            "version": "7.0.9"
+            "version": "7.1.0"
           },
           {
             "name": "org.springframework:spring-orm",
             "purl": "",
-            "version": "7.0.9"
+            "version": "7.1.0"
           },
           {
             "name": "org.springframework:spring-tx",
             "purl": "",
-            "version": "7.0.9"
+            "version": "7.1.0"
           },
           {
             "name": "org.springframework:spring-web",
             "purl": "",
-            "version": "7.0.9"
+            "version": "7.1.0"
           },
           {
             "name": "org.springframework:spring-webmvc",
             "purl": "",
-            "version": "7.0.9"
+            "version": "7.1.0"
           },
           {
             "name": "org.springframework:spring-websocket",
             "purl": "",
-            "version": "7.0.9"
+            "version": "7.1.0"
           },
           {
             "name": "org.tukaani:xz",
@@ -1884,17 +1874,22 @@
           {
             "name": "org.yaml:snakeyaml",
             "purl": "",
-            "version": "2.6"
+            "version": "2.7"
           },
           {
             "name": "tools.jackson.core:jackson-core",
             "purl": "",
-            "version": "3.1.5"
+            "version": "3.1.8"
           },
           {
             "name": "tools.jackson.core:jackson-databind",
             "purl": "",
-            "version": "3.1.5"
+            "version": "3.1.8"
+          },
+          {
+            "name": "tools.jackson.dataformat:jackson-dataformat-yaml",
+            "purl": "",
+            "version": "3.1.8"
           },
           {
             "name": "xmlpull:xmlpull",
@@ -1924,13 +1919,13 @@
         "dotnet": 0,
         "freebsd": 152,
         "go": 11,
-        "java": 149,
+        "java": 148,
         "node": 0,
         "php": 0,
         "python": 2,
         "ruby": 0,
         "rust": 0,
-        "total": 314
+        "total": 313
       }
     }
   }
