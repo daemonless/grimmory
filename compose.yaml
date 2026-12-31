@@ -3,7 +3,7 @@ name: grimmory
 x-daemonless:
   title: "Grimmory"
   icon: ":material-bookshelf:"
-  category: "Media Management"
+  category: "Media & Photos"
   description: "Self-hosted digital library — successor to BookLore, with smart shelves, metadata, Kobo/KOReader sync, OPDS support, and a built-in reader."
   upstream_url: "https://github.com/grimmory-tools/grimmory"
   web_url: "https://grimmory.org/"
