@@ -5,7 +5,7 @@
 # --------------------------------------------------------------------------
 
 ARG GRIMMORY_VERSION=latest
-ARG BASE_VERSION=15.1
+ARG BASE_VERSION=15
 
 # --- Stage 1: Upstream Linux (Source) ---
 FROM --platform=linux/amd64 ghcr.io/grimmory-tools/grimmory:${GRIMMORY_VERSION} AS upstream
@@ -30,7 +30,7 @@ LABEL org.opencontainers.image.title="Grimmory" \
       org.opencontainers.image.licenses="AGPL-3.0" \
       org.opencontainers.image.vendor="daemonless" \
       org.opencontainers.image.authors="daemonless" \
-      io.daemonless.category="Media Management" \
+      io.daemonless.category="Media & Photos" \
       io.daemonless.volumes="/app/data,/books,/bookdrop" \
       io.daemonless.arch="${FREEBSD_ARCH}" \
       io.daemonless.upstream-url="${UPSTREAM_URL}" \
@@ -48,7 +48,8 @@ RUN pkg-slim enable && \
 COPY --from=upstream /app/app.jar /app/app.jar
 
 # Write version
-RUN VERSION=$(fetch -qo - "${UPSTREAM_URL}" | sed -n 's/.*"tag_name"[^"]*"\([^"]*\)".*/\1/p' | tr -d 'v') && \
+RUN --mount=type=secret,id=github_token \
+    VERSION=$(daemonless fetch --jq "${UPSTREAM_JQ}" "${UPSTREAM_URL}" | tr -d 'v') && \
     echo "$VERSION" > /app/version
 
 # Copy service definitions
