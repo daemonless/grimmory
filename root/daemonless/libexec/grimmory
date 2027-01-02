@@ -1,6 +1,57 @@
 #!/bin/sh
 # Grimmory Spring Boot service
 
+# Wait for the configured database TCP port before starting Spring Boot so a
+# cold-booting MariaDB sidecar does not cause Hikari/Flyway to exit on startup.
+db_url="${DATABASE_URL:-${SPRING_DATASOURCE_URL:-}}"
+case "$db_url" in
+    *://*)
+        authority="${db_url#*://}"
+        authority="${authority%%/*}"
+        authority="${authority%%\?*}"
+        authority="${authority%%,*}"
+        authority="${authority##*@}"
+        case "$authority" in
+            \[*\]:*)
+                db_host="${authority#\[}"
+                db_host="${db_host%%\]*}"
+                db_port="${authority##*:}"
+                ;;
+            \[*\])
+                db_host="${authority#\[}"
+                db_host="${db_host%%\]*}"
+                db_port="3306"
+                ;;
+            *:*)
+                db_host="${authority%:*}"
+                db_port="${authority##*:}"
+                ;;
+            *)
+                db_host="$authority"
+                db_port="3306"
+                ;;
+        esac
+        case "$db_port" in
+            ''|*[!0-9]*) db_port="" ;;
+        esac
+        if [ -n "$db_host" ] && [ -n "$db_port" ]; then
+            echo "[grimmory] Waiting for database (${db_host}:${db_port})..."
+            i=0
+            while [ "$i" -lt 60 ]; do
+                if nc -z -w 1 "$db_host" "$db_port" >/dev/null 2>&1; then
+                    echo "[grimmory] Database (${db_host}:${db_port}) is ready"
+                    break
+                fi
+                sleep 1
+                i=$((i + 1))
+            done
+            if [ "$i" -ge 60 ]; then
+                echo "[grimmory] Timed out waiting for database (${db_host}:${db_port}); starting anyway" >&2
+            fi
+        fi
+        ;;
+esac
+
 cd /app
 
 exec \
